@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Work Term Report</title>
+    
+    <!--Bootstrap CSS reference-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!--Dark mode creation-->
+    <style>
+      body {
+        background-color: #121212; 
+        color: #ffffff; 
+      }
+      .custom-blue {
+        color: #3b59ff; 
+      }
+      .top-left-info {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        font-size: 0.95rem;
+      }
+      .top-right-icon {
+        position: absolute;
+        top: 19px;
+        right: 11%;
+        width: 70px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        cursor: pointer;
+      }
+      .top-right-icon img {
+        width: 52px;
+        height: 52px;
+        object-fit: cover;
+        border-radius: 6px;
+      }
+      .top-right-icon span {
+        margin-top: 2px;
+        color: #ffffff;
+        font-size: 0.6rem;
+        line-height: 1;
+        white-space: nowrap;
+      }
+      .top-right-toggle {
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+      }
+      .top-right-toggle:checked + .top-right-icon {
+        animation: spin-weed 0.8s ease-in-out;
+      }
+      @keyframes spin-weed {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      .intro-paragraph {
+        max-width: 950px;
+        margin: 0;
+        text-align: left;
+        line-height: 1.6;
+        font-size: 1rem;
+      }
+      .intro-heading {
+        margin-left: 0;
+      }
+      .goals-heading {
+        margin-top: 4rem !important;
+      }
+      .job-description-heading {
+        margin-top: 4rem !important;
+      }
+      .conclusion-heading {
+        margin-top: 4rem !important;
+      }
+      .intro-section {
+        margin-top: 5rem !important;
+        padding-left: 0;
+      }
+      .office-image,
+      .desk-image,
+      .event-image {
+        border-radius: 12px;
+      }
+      .office-image {
+        width: 100%;
+        max-width: 500px;
+        display: block;
+        margin: 0 auto;
+      }
+      .office-image-wrapper {
+        width: 100%;
+      }
+      .image-subheader {
+        font-size: 0.75rem;
+        color: #9ecbff;
+      }
+      .goal-subheading {
+        color: #9ecbff;
+        font-weight: bold;
+        text-decoration: underline;
+      }
+      .desk-image {
+        width: 100%;
+        height: auto;
+      }
+      .desk-image-wrapper {
+        float: left;
+        width: 500px;
+        max-width: 100%;
+        margin: 0 1rem 0.75rem 0;
+      }
+      .event-images {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        clear: both;
+        margin-top: 1.25rem;
+      }
+      .event-image-wrapper {
+        flex: 0 0 calc((85% - 2rem) / 3);
+        min-width: 0;
+      }
+      .event-image {
+        width: 100%;
+        max-width: none;
+        aspect-ratio: 9 / 16;
+        object-fit: cover;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    
+    <!-- Top Left Information -->
+    <div class="top-left-info">
+      <div style="color: #a0a0a0;">Gael Dsouza</div>
+      <div class="custom-blue">Computer Science</div>
+    </div>
+    <input class="top-right-toggle" type="checkbox" id="weed-toggle">
+    <label class="top-right-icon" for="weed-toggle">
+      <img src="images/wee.png" alt="Weed icon" width="60" height="60">
+      <span>Click me!</span>
+    </label>
+
+    <!-- Header Section -->
+    <header class="py-5 text-center mt-5">
+      <div class="container">
+        <h1 class="display-5">Work Term-1 Report</h1>
+        <h3 class="custom-blue mt-3 fs-4">Aurora Cannabis Inc. - IT Service Desk Co-op</h3>
+      </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="container intro-section">
+      <h2 class="custom-blue fw-bold mb-4 intro-heading">Introduction</h2>
+      
+      <div class="intro-paragraph">
+      <p>
+        This website summarizes my first work term experience as an IT service desk Co-op at Aurora Cannabis Inc. at the
+         Brampton Distribution Center. My role focused on providing level 1 technical support for end users using the Service Now ticketing system, 
+         provisioning and configuring laptops using the Windows Autopilot process, and working with the Cybersecurity team to resolve various issues 
+         flagged by Bell Cyber. I'm also working on a project that involves disabling and clearing stale devices from Aurora's Active Directory and Service Now Assets.
+      </p>
+      </div>
+
+      <div class="office-image-wrapper d-flex flex-column align-items-center mt-4">
+        <img src="images/officeimage.jpg" class="img-fluid office-image" alt="Aurora Cannabis office building">
+        <h3 class="image-subheader text-center mt-3">Brampton Distribution Center</h3>
+      </div>
+
+      <h2 class="custom-blue fw-bold mb-4 intro-heading mt-5">About Aurora Cannabis Inc.</h2>
+      <div class="intro-paragraph">
+        <p>Aurora Cannabis Inc. is a Canadian licensed cannabis producer, headquartered in Edmonton. As of September 2018, Aurora Cannabis had eight licensed production facilities, five sales licences, and operations in 25 countries.
+          It had a funded capacity of over 625,000 kilograms of cannabis production per annum with the bulk of capacity based in Canada and a growing presence in international markets, particularly Denmark.
+          The IT team at Aurora has various departments such as Service Desk, Infrastructure, Cybersecurity, Applications, Business Intelligence to name a few. As a co-op student within the 
+        Service Desk team, I had the opportunity to work and interact with almost all the IT departments which made this co-op experience eductional.</p>
+        <div class="desk-image-wrapper">
+          <img src="images/desk.jpg" class="desk-image" alt="Aurora Cannabis service desk">
+          <h3 class="image-subheader text-center mt-3">My desk in the IT Office</h3>
+        </div>
+        <p>Most of the employees at the company are either remote or work on a hybrid schedule, but as a co-op student, I got the opportunity to work on-site with other Aurora employees at the Brampton Distribution center.</p>
+        <p class="mt-4">Since most of the employee were remote, I'd use teams to reach out to users to help troubleshoot their issues
+          or just to engage in casual discussions with other employees.</p>
+        <p>Every month, the site would organize various activites for us to stay engaged. From playing mini golf in the office to having BBQ's together, events like these brought the employees together
+          and helped me get to know each of them better. </p> 
+        <div class="event-images">
+          <div class="event-image-wrapper text-center">
+            <img src="images/poke.jpg" class="event-image" alt="Poke event">
+            <div class="image-subheader mt-2">Poke bowl</div>
+          </div>
+          <div class="event-image-wrapper text-center">
+            <img src="images/bbq.jpg" class="event-image" alt="BBQ event">
+            <div class="image-subheader mt-2">On-site BBQ</div>
+          </div>
+          <div class="event-image-wrapper text-center">
+            <img src="images/booster.jpg" class="event-image" alt="Booster event">
+            <div class="image-subheader mt-2">Booster juice</div>
+          </div>
+        </div>
+        <p class="mt-4">Other than the monthly on-site engagement activities, 
+          we'd also have the occasional treat of ordering in. I got to see Aurora celebrate making it to Times Canada's Best Companies 2026 list. To celebrate this, we ordered Booster Juice.
+          Out of my many first's during this co-op term, one of them was having a poke bowl for the first time. 
+          I also had the opportunity to try Indo-Caribbean food for the first time as well.</p>
+        <p class="mt-4"> Besides on-site activites, the IT team also helped us stay connected with people who worked remotely
+        through monthly virtual events called "IT Social Club". From interactive Kahoot's to Chair Yoga, these events helped us stay connected 
+        and allowed us to take a break from work to have some fun.
+        </p>
+      </div>
+
+      <h2 class="custom-blue fw-bold mb-4 intro-heading mt-5 goals-heading">Goals</h2>
+      <div class="intro-paragraph">
+        <h3 class="goal-subheading">Goal 1: Evergreen Project - Replacing 174 EOL Devices</h3>
+        <p>As a part of the Evergreen project, we were looking to replace 174 End-of-life devices with newer ones. 
+          My main goal was to provision and setup 3 new laptops every week, which included working with the user to install any apps they'd require. 
+          I specifically wanted to learn how to use Windows Autopilot for device deployment because Autopilot provisioning is an industry standard I want to master for future Service desk or infrastructure roles. 
+          In the first month of the project, I was able to provision 1 device per week as I was still learning the Autopilot process. However, a month later, I was able to provision upto 5 devices each week. 
+          Along with the other IT team members we were able to Evergreen a significant number of devices. However, the Evergreen project has now been put on hold due to a lack of new devices.</p>
+      </div>
+      <div class="intro-paragraph mt-5">
+        <h3 class="goal-subheading">Goal 2: Handling INC tickets and SCTASK tickets</h3>
+        <p>My initial goal was to resolve 10 tickets (both SCTASK and INC tickets) per week. 
+          This would help me develop my technical troubleshooting skills by handling various tech issues while also being able to help keep our ticket queue clear, ensuring users receive proper help in a timely manner. 
+          Within 4 months, I was able to close approximately 450 INC tickets total. 
+          While most of these tickets were helping user troubleshoot their Tech issues, some of them were also Beginning of Service tickets which are submitted to help a user onboard or End of Service tickets which are submitted to help a user offboard. 
+      I was also able to close approximately 200 SCTASKS, which mostly consist of adding certain groups to a users membership, creating external guest accounts or creating shared mailboxes.My initial goal was 10 tickets (both SCTASK and INC tickets) per week, but after my first month, I was able to close nearly 25 tickets per week.</p>
+      </div>
+      <div class="intro-paragraph mt-5">
+        <h3 class="goal-subheading">Goal 3: Completing the ConnectWise Automate course</h3>
+        <p>I was assigned a course on ConnectWise Automate which would help me get a better understanding of our platform. ConnectWise Automate is a tool we use to monitor all Aurora devices. We can use it to remotely connect to devices to help troubleshoot issues, push scripts to install certain applications, monitor device health, see who's logged into a device, or even see what apps the device currently has. I was able to complete the full course during my work term. Doing so allowed me to better understand the tools this platform had to offer. This course on ConnectWise Automate will directly benefit my next co-op term experience by allowing me to jump right into advanced scripting and remote support tasks.</p>
+      </div>
+      <div class="intro-paragraph mt-5">
+        <h3 class="goal-subheading">Goal 4: Learning about the various tools and services on ServiceNow</h3>
+        <p>ServiceNow is a platform we use to manage our tickets and IT assets. As I became more familiar with the platform, I was able to confidently work on tickets and close them on time. One of the projects I worked on this term was to clear up all stale devices within our platforms like Active Directory, ServiceNow and Intune. ServiceNow was the best tool for me to utilize as I was able to access all of our IT assets through there. I was also able to learn how workflows are created within ServiceNow which provided a better understanding on how workflows can be created to ensure appropriate approvals are invoked for service requests.</p>
+      </div>
+      <div class="intro-paragraph mt-5">
+        <h3 class="goal-subheading">Goal 5: Microsoft Autopilot process and understanding how it helps provisioning Aurora Cannabis Inc. devices</h3>
+        <p>Autopilot is a tool created by Microsoft to help provision devices that fit company standard. My goal was to fully understand how Autopilot syncs to Intune and Active Directory to ensure devices were provisioned on time and accurately. Sometimes, devices tend to fail during the Autopilot process. Thus, understanding how Autopilot works and how to fix some of the common issues faced by Autopilot, I was able to resolve these issues quickly and ensured Aurora devices have been registered on our platforms, to ensure compliance standards are met.</p>
+      </div>
+
+      <h2 class="custom-blue fw-bold mb-4 intro-heading mt-5 job-description-heading">Job description</h2>
+      <div class="intro-paragraph">
+        <p>As an IT Service Desk Co-op student, my role primarily focused on Service Desk operations while also gaining hands-on exposure to IT infrastructure and cloud services. 
+          I have to handle incoming tickets in our ServiceNow queue, assisting with provisioning and configuring laptops using Microsoft Intune and Autopilot, assigning licenses to users using security groups within AD, fixing hardware issues related to Laptops or PCS. I also had the opportunity to work on 2 projects, the Evergreen project and the Stale Devices cleanup project. 
+          For the Evergreen project, I had to collaborate with my fellow IT service desk team members to ensure all old Microsoft Surface books were replaced with the newer Lenovo Devices. 
+          The Stale Devices project was lead by me and the IT team lead, where we had to disable and move all devices that haven't been logged into for more than 180 days.
+        Most of the skills required for me to succeed in this role had to be learnt on the job. While some skills like scripting or cloud management were taught at University, most of my troubleshooting skills had to be learnt by handling various tickets and learning along the way.</p>
+      </div>
+      <h2 class="custom-blue fw-bold mb-4 intro-heading mt-5 conclusion-heading">Conclusion</h2>
+      <div class="intro-paragraph">
+        <p>Overall, the first 4 months of my 8-month co-op term at Aurora Cannabis Inc. has provided a great opportunity for me to apply my theoretically IT knowledge to actual IT issues. As we progressed through the term, I was able to handle more complex tickets and tasks assigned to me by the IT team lead. I was able to simultaneously learn and provide my help to the service desk team by handling complex tickets, communicating with users and other teams within Aurora to ensure issues are resolved on time, and escalating an issues whenever required. I gained a much stronger understanding on how various tools like ServiceNow, Azure, Intune, and Active Directory are important to ensure IT Service Desk functions smoothly. 
+        </p>
+        <p>Besides the technical experience, Aurora provided the best environment for me to learn and grow as co-op student. Everyone was extremely friendly and welcoming, making me feel like I belonged at Aurora right from the start. This made my learning experience more fun and enjoyable.</p>
+      </div>
+    </main>
+
+    <!-- Local Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
